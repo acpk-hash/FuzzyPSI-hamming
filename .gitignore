@@ -39,3 +39,21 @@
 
 # debug information files
 *.dwo
+
+# build outputs
+/build/
+/out/
+
+# local data and generated experiment files
+/data/full/
+*.log
+*.csv.tmp
+*.json.tmp
+
+# python caches
+__pycache__/
+*.pyc
+
+# editor files
+.vscode/
+.idea/
